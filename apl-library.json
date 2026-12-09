@@ -1,20 +1,20 @@
 {
-  "name": "zipfile36",
-  "package": "zipfile36",
-  "version": "1.0.0",
-  "title": "مكتبة zipfile36 — مكتبة zipfile36 للغة APL للغة APL",
-  "description": "مكتبة zipfile36 للغة APL. كلمات عربية للغة APL تلف حزمة zipfile36.",
-  "entry": "zipfile36_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zipfile36"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zipfile36"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zipfile36"
+ "name": "zipfile36",
+ "package": "zipfile36",
+ "version": "1.0.0",
+ "title": "مكتبة zipfile36 للغة APL",
+ "description": "مكتبة zipfile36 للغة APL. كلمات عربية للغة APL تلف حزمة zipfile36.",
+ "entry": "zipfile36_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zipfile36"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zipfile36"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zipfile36"
 }
