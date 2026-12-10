@@ -3,7 +3,7 @@
  "package": "zipfile36",
  "version": "1.0.0",
  "title": "مكتبة zipfile36 للغة APL",
- "description": "مكتبة zipfile36 للغة APL. كلمات عربية للغة APL تلف حزمة zipfile36.",
+ "description": "قراءة وكتابة أرشيفات ZIP بواجهة أقدم بأسماء عربية: الضغط والاستخراج.",
  "entry": "zipfile36_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
